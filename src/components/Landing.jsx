@@ -323,7 +323,7 @@ export default function Landing({ onStart, onShowPreLanding }) {
 
       <header className="marketing-header sticky top-0 z-40">
         <div className="mx-auto grid max-w-7xl grid-cols-[auto_1fr_auto] items-center gap-x-3 gap-y-2 px-4 py-2 sm:px-8 lg:gap-x-5 lg:py-3">
-          <a href="#top" aria-label="فالگون، رفتن به بالای صفحه" className="col-start-1 row-start-1 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300"><img src="./logo.png" alt="فالگون" className="h-12 w-12 object-contain sm:h-14 sm:w-14" /></a>
+          <a href="#top" aria-label="فالگون، رفتن به بالای صفحه" className="col-start-1 row-start-1 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300"><img src="/Falgon/logo.png" alt="فالگون" className="h-12 w-12 object-contain sm:h-14 sm:w-14" /></a>
           <nav className="marketing-nav col-span-3 row-start-2 flex min-w-0 flex-wrap items-center justify-start gap-x-5 gap-y-1 py-1 text-sm font-semibold text-slate-400 sm:gap-x-7 lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:flex-nowrap lg:justify-self-center lg:gap-6" aria-label="ناوبری اصلی">
             <a href="#top" className="marketing-nav-link">خانه</a>
             <a href="#how-it-works" className="marketing-nav-link">روش کار</a>
