@@ -46,7 +46,7 @@ export function Brand({ size = 'md', className }) {
           'grid place-items-center bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-lg shadow-brand-600/25'
         )}
       >
-        <img src="/favicon.png" alt="" className="h-full w-full rounded-[40%] object-cover" />
+        <img src="/Falgon/favicon.png" alt="" className="h-full w-full rounded-[40%] object-cover" />
       </div>
       <div className="leading-tight">
         <div className={cx('font-extrabold tracking-tight', sizes.text)}>فالگون</div>
