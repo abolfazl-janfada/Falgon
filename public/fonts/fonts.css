@@ -1,0 +1,36 @@
+/* قلم محلی برنامه را با وزن‌های مختلف به مرورگر معرفی می‌کند تا صفحه برای نمایش متن فارسی
+   به دانلود فونت از سرویس بیرونی وابسته نباشد. */
+
+
+/* چهار وزن یک خانواده ثبت می‌شوند تا مرورگر برای متن معمولی و عنوان‌ها وزن درست را انتخاب کند. */
+@font-face {
+  font-family: 'Meem';
+  src: url('/fonts/Meem.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Meem';
+  src: url('/fonts/Meem-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Meem';
+  src: url('/fonts/Meem-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Meem';
+  src: url('/fonts/Meem-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
